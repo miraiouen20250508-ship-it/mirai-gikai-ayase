@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="バラの花と田園のマーク">
+  <path d="M4 38 Q14 32 24 38 Q34 44 44 38 L44 44 Q34 50 24 44 Q14 38 4 44 Z" fill="#2f6b4f"/>
+  <circle cx="24" cy="20" r="10" fill="#8e2447"/>
+  <circle cx="24" cy="20" r="6" fill="#c04a6d"/>
+  <circle cx="24" cy="20" r="2.5" fill="#f3c6d3"/>
+  <path d="M24 30 L24 40" stroke="#2f6b4f" stroke-width="3"/>
+</svg>

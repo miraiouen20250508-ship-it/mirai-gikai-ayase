@@ -1,0 +1,2030 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "令和8年は定例会4回・臨時会2回の計6会期があり、12月定例会（11月26日〜12月16日）は開催中です。令和9年3月定例会は開催予定としてのみ触れています。\n3月定例会では一般会計367億3千万円（前年度比0.2％減）の当初予算を審議し、非核三原則の堅持や国保財政への国庫負担増額を求める意見書案、中東地域の早期事態収拾を求める決議案が否決されました。9月定例会では令和7年度決算5会計が賛否の分かれる中で認定され、議員定数の削減・維持をめぐる陳情が審査されました。12月定例会では市道路線の廃止・認定46件や指定管理者の指定のほか、議員定数を20人から18人へ削減する議員提出議案などが最終日に採決予定です。\n上程は議案・諮問・報告・意見書案・決議案・議員提出議案・陳情など計169件（請願は公式一覧で確認できていません）。一般質問は定例会4回で延べ59人（全員一問一答方式）で、代表質疑の区分は公式資料で確認できないため全て一般質問として扱っています。議員ごとの賛否は議会だよりで公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
+  "sessions": [
+    {
+      "id": "2026-01-extra",
+      "name": "令和8年1月臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "令和7年度一般会計補正予算（第8号）の専決処分承認と同補正予算（第9号）の2件を審議し、それぞれ承認・可決した。会期は1日。",
+      "bills": [
+        {
+          "id": "2026-01-extra-1",
+          "number": "第1号議案",
+          "title": "専決処分の承認について（令和7年度綾瀬市一般会計補正予算（第8号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23984.html"
+        },
+        {
+          "id": "2026-01-extra-2",
+          "number": "第2号議案",
+          "title": "令和7年度綾瀬市一般会計補正予算（第9号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23984.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23984.html"
+      ],
+      "startDate": "2026-01-23",
+      "endDate": "2026-01-23"
+    },
+    {
+      "id": "2026-03-regular",
+      "name": "令和8年3月定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "令和8年度当初予算5会計と条例改正11件など市長提出25件を原案可決した。一般会計は367億3千万円で前年度比0.2％減。意見書案1件を可決し、意見書案2件と決議案1件は否決された。",
+      "bills": [
+        {
+          "id": "2026-03-regular-1",
+          "number": "第3号議案",
+          "title": "令和8年度綾瀬市一般会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "discussion": "一般会計367億3千万円（前年度比0.2％減、過去最大だった前年度に次ぐ水準）。市税は4.3％増の約146億9千万円を見込む一方、市債は58.5％減。委員会審査では各常任委員会とも賛成多数で原案可決とされ、意見が分かれた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-2",
+          "number": "第4号議案",
+          "title": "令和8年度綾瀬市国民健康保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-3",
+          "number": "第5号議案",
+          "title": "令和8年度綾瀬市介護保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-4",
+          "number": "第6号議案",
+          "title": "令和8年度綾瀬市後期高齢者医療事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-5",
+          "number": "第7号議案",
+          "title": "令和8年度綾瀬市公共下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-6",
+          "number": "第8号議案",
+          "title": "綾瀬市行政手続条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-7",
+          "number": "第9号議案",
+          "title": "綾瀬市一般職の職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-8",
+          "number": "第10号議案",
+          "title": "綾瀬市職員定数条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-9",
+          "number": "第11号議案",
+          "title": "綾瀬市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-10",
+          "number": "第12号議案",
+          "title": "綾瀬市市税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-11",
+          "number": "第13号議案",
+          "title": "綾瀬市障害者愛護手当支給条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-12",
+          "number": "第14号議案",
+          "title": "綾瀬市介護保険条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-13",
+          "number": "第15号議案",
+          "title": "綾瀬市国民健康保険税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-14",
+          "number": "第16号議案",
+          "title": "綾瀬市保育料条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-15",
+          "number": "第17号議案",
+          "title": "綾瀬市子ども・子育て会議条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-16",
+          "number": "第18号議案",
+          "title": "綾瀬市火災予防条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-17",
+          "number": "第19号議案",
+          "title": "和解について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-18",
+          "number": "第20号議案",
+          "title": "市道路線の廃止について（R274）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-19",
+          "number": "第21号議案",
+          "title": "市道路線の廃止について（R479-1）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-20",
+          "number": "第22号議案",
+          "title": "市道路線の廃止について（R481-1）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-21",
+          "number": "第23号議案",
+          "title": "市道路線の廃止について（R470）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-22",
+          "number": "第24号議案",
+          "title": "市道路線の認定について（R470-1）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-23",
+          "number": "第25号議案",
+          "title": "令和7年度綾瀬市一般会計補正予算（第10号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-24",
+          "number": "第26号議案",
+          "title": "令和7年度綾瀬市後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-25",
+          "number": "第27号議案",
+          "title": "令和7年度綾瀬市公共下水道事業会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-26",
+          "number": "意見書案第1号",
+          "title": "平和国家の理念を踏まえた我が国の国際社会に果たすべき役割を尊重する政策の推進を求める意見書",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-27",
+          "number": "意見書案第2号",
+          "title": "非核三原則の堅持を求める意見書",
+          "result": "否決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-28",
+          "number": "意見書案第3号",
+          "title": "国民健康保険財政への国庫負担の増額を求める意見書",
+          "result": "否決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        },
+        {
+          "id": "2026-03-regular-29",
+          "number": "決議案第1号",
+          "title": "外交努力により中東地域の早期事態収拾を求める決議",
+          "result": "否決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "岡徳行",
+          "kind": "一般質問",
+          "topic": "30年後に向けたまちづくりについて／基地政策と平和政策について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "安藤多惠子",
+          "kind": "一般質問",
+          "topic": "未来に向けた綾瀬のまちづくりについて／クーポン券配布の方法について／リサイクルプラザの在り方について",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "古郡敏正",
+          "kind": "一般質問",
+          "topic": "落合・吉岡地区のまちづくりについて／2027年国際園芸博覧会と綾瀬市の関わりについて",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "野田広吉",
+          "kind": "一般質問",
+          "topic": "可燃ごみの減量化について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "畑井陽子",
+          "kind": "一般質問",
+          "topic": "みんなでつくる農業政策と地産地消のこれから／市民の不安に寄り添うPFAS対策について",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "笠間功治",
+          "kind": "一般質問",
+          "topic": "地方公共団体における入札・契約手続の運用について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "越川好昭",
+          "kind": "一般質問",
+          "topic": "中心市街地再整備構想の課題と対策について／交通利便性の向上について／基地対策協議会の講演会について／防音工事対象地域の見直しに関わる状況について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "天笠哲史",
+          "kind": "一般質問",
+          "topic": "みんなで向き合う認知症対策について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "三谷小鶴",
+          "kind": "一般質問",
+          "topic": "身近な暮らしから広げる循環型社会の推進について／市民に分かりやすい行政の推進について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "成田龍二",
+          "kind": "一般質問",
+          "topic": "海外の移民政策の失敗に学んだ日本語習得推進について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "福田久美子",
+          "kind": "一般質問",
+          "topic": "こども誰でも通園制度について／高齢者の安心できる暮らしと環境づくりについて",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "古市正",
+          "kind": "一般質問",
+          "topic": "職員の人材育成と早期登用制度の構築について／現業職員の採用について／職員へのカスタマーハラスメント対策について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "上田博之",
+          "kind": "一般質問",
+          "topic": "難聴者や失聴者の生活に必要な情報を保障するために",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        },
+        {
+          "member": "武藤俊宏",
+          "kind": "一般質問",
+          "topic": "綾瀬市公共施設再編計画について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260309press.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23980.html"
+      ],
+      "startDate": "2026-02-25",
+      "endDate": "2026-03-23",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録に掲載されていますが、個別要旨の転記は今後の更新で追加します。"
+    },
+    {
+      "id": "2026-05-extra",
+      "name": "令和8年5月臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "地方税法改正等に伴う専決処分2件を承認し、固定資産評価審査委員会委員と監査委員の選任に同意した。副議長の辞職・選挙も行われた。",
+      "bills": [
+        {
+          "id": "2026-05-extra-1",
+          "number": "第28号議案",
+          "title": "綾瀬市固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "summary": "山田正志氏再任",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24093.html"
+        },
+        {
+          "id": "2026-05-extra-2",
+          "number": "第29号議案",
+          "title": "専決処分の承認について（綾瀬市市税条例及びアメリカ合衆国軍隊の構成員等の所有する軽自動車等に対する軽自動車税の種別割の特例に関する条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24093.html"
+        },
+        {
+          "id": "2026-05-extra-3",
+          "number": "第30号議案",
+          "title": "専決処分の承認について（綾瀬市国民健康保険税条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "summary": "会議録では起立多数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24093.html"
+        },
+        {
+          "id": "2026-05-extra-4",
+          "number": "第31号議案",
+          "title": "綾瀬市監査委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24093.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24093.html"
+      ],
+      "startDate": "2026-05-12",
+      "endDate": "2026-05-12"
+    },
+    {
+      "id": "2026-06-regular",
+      "name": "令和8年6月定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "補正予算、公民館・自治会館条例改正、市道廃止・認定、農業委員会委員14人の任命など議案26件と諮問1件、意見書1件を処理した。陳情1件は委員会で趣旨不了承となった。",
+      "bills": [
+        {
+          "id": "2026-06-regular-1",
+          "number": "第32号議案",
+          "title": "綾瀬市一般職の職員の特殊勤務手当に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-2",
+          "number": "第33号議案",
+          "title": "綾瀬市立公民館条例及び綾瀬市自治会館条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "discussion": "公民館・自治会館条例の改正。委員会審査は多数による原案可決で、賛否が分かれた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-3",
+          "number": "第34号議案",
+          "title": "動産の取得について（学校給食センター厨房機器更新に伴う物品）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-4",
+          "number": "第35号議案",
+          "title": "市道路線の廃止について（R1491）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-5",
+          "number": "第36号議案",
+          "title": "市道路線の認定について（R1491-1）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-6",
+          "number": "第37号議案",
+          "title": "市道路線の認定について（R10-10）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-7",
+          "number": "第38号議案",
+          "title": "市道路線の認定について（R17-2）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-8",
+          "number": "第39号議案",
+          "title": "市道路線の認定について（R643-7）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-9",
+          "number": "第40号議案",
+          "title": "市道路線の認定について（R818-5）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-10",
+          "number": "第41号議案",
+          "title": "令和8年度綾瀬市一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-11",
+          "number": "第42号議案",
+          "title": "令和8年度綾瀬市公共下水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-12",
+          "number": "第43号議案",
+          "title": "動産の取得について（高規格救急自動車）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-13",
+          "number": "第44号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-14",
+          "number": "第45号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-15",
+          "number": "第46号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-16",
+          "number": "第47号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-17",
+          "number": "第48号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-18",
+          "number": "第49号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-19",
+          "number": "第50号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-20",
+          "number": "第51号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-21",
+          "number": "第52号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-22",
+          "number": "第53号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-23",
+          "number": "第54号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-24",
+          "number": "第55号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-25",
+          "number": "第56号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-26",
+          "number": "第57号議案",
+          "title": "綾瀬市農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-27",
+          "number": "第1号諮問",
+          "title": "公共下水道事業受益者分担金の賦課決定処分に係る審査請求に対する裁決について",
+          "result": "異議ないもの",
+          "detailStatus": "pending",
+          "discussion": "公共下水道事業受益者分担金の賦課決定処分に係る審査請求に対する裁決について諮問され、「異議ないもの」とされた。委員会審査は多数で、賛否が分かれた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-28",
+          "number": "意見書案第4号",
+          "title": "地方財政の充実・強化を求める意見書",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        },
+        {
+          "id": "2026-06-regular-29",
+          "number": "陳情第48号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "趣旨不了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "総務教育常任委員会、賛成者なし",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "岡徳行",
+          "kind": "一般質問",
+          "topic": "電子クーポン「あやPon！」の受け取り状況について／生理用品提供、配布事業の施策の広がりについて",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "安藤多惠子",
+          "kind": "一般質問",
+          "topic": "SNS問題への対処について／国際化推進のための政策について／スポーツ施設の在り方について",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "金江大志",
+          "kind": "一般質問",
+          "topic": "複合的な交通インフラの充実について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "古郡敏正",
+          "kind": "一般質問",
+          "topic": "綾瀬市LINE公式アカウントの今後の運用方法と情報発信について／市内の民地における樹木管理について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "石井麻理",
+          "kind": "一般質問",
+          "topic": "防災・危機管理体制の再編について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "三谷小鶴",
+          "kind": "一般質問",
+          "topic": "市立中学校の部活動について／児童生徒の健康診断について／子供たち等をSNSトラブルや犯罪被害から守る取組について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "笠間功治",
+          "kind": "一般質問",
+          "topic": "将来のまちづくりを見据えた企業進出の考え方について／ピロリ菌対策事業について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "野田広吉",
+          "kind": "一般質問",
+          "topic": "災害廃棄物処理計画について／指定難病についての支援について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "天笠哲史",
+          "kind": "一般質問",
+          "topic": "防犯対策について／学校給食について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "畑井陽子",
+          "kind": "一般質問",
+          "topic": "公民連携事業について／誰も取り残さないDXと情報発信について",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "成田龍二",
+          "kind": "一般質問",
+          "topic": "市民の防災リテラシー向上について／歴史上初の教育基本法第14条違反による教育への影響は",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "越川好昭",
+          "kind": "一般質問",
+          "topic": "食料自給を高めることについて／ばらの里の民設民営化について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "古市正",
+          "kind": "一般質問",
+          "topic": "安全・良好な自転車走行環境の整備と、交通安全対策について／子育て世代の就労支援と、児童の安全確保に向けた小学校における「朝の子供の居場所づくり」について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "上田博之",
+          "kind": "一般質問",
+          "topic": "給食費無償化から取り残された子どもたちへの対応は／在日米軍のイラン出撃への見解と市内企業への影響は",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        },
+        {
+          "member": "福田久美子",
+          "kind": "一般質問",
+          "topic": "労働災害を予防できる熱中症対策について／介護人材の確保や育成への支援について",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260609gikainage.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24094.html"
+      ],
+      "startDate": "2026-06-01",
+      "endDate": "2026-06-19",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録に掲載されていますが、個別要旨の転記は今後の更新で追加します。"
+    },
+    {
+      "id": "2026-09-regular",
+      "name": "令和8年9月定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "令和7年度5会計決算をいずれも賛成多数で認定し、補正予算4件と工事契約2件などを可決した。議員定数に関する陳情3件では削減を求める陳情が趣旨了承、維持を求める2件が趣旨不了承となり、非核三原則の意見書は賛成11・反対6で可決された。",
+      "bills": [
+        {
+          "id": "2026-09-regular-1",
+          "number": "第58号議案",
+          "title": "令和7年度綾瀬市一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成12・反対5",
+          "discussion": "令和7年度決算5会計は全て認定されたが賛否が分かれた（一般会計は賛成12・反対5、国保・介護・下水道は賛成14・反対3、後期高齢者は賛成15・反対2。議長は採決に加わらない）。議会だよりは「令和7年度5会計決算を賛成多数で認定」と報じた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-2",
+          "number": "第59号議案",
+          "title": "令和7年度綾瀬市国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成14・反対3",
+          "discussion": "令和7年度決算5会計は全て認定されたが賛否が分かれた（一般会計は賛成12・反対5、国保・介護・下水道は賛成14・反対3、後期高齢者は賛成15・反対2。議長は採決に加わらない）。議会だよりは「令和7年度5会計決算を賛成多数で認定」と報じた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-3",
+          "number": "第60号議案",
+          "title": "令和7年度綾瀬市介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成14・反対3",
+          "discussion": "令和7年度決算5会計は全て認定されたが賛否が分かれた（一般会計は賛成12・反対5、国保・介護・下水道は賛成14・反対3、後期高齢者は賛成15・反対2。議長は採決に加わらない）。議会だよりは「令和7年度5会計決算を賛成多数で認定」と報じた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-4",
+          "number": "第61号議案",
+          "title": "令和7年度綾瀬市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成15・反対2",
+          "discussion": "令和7年度決算5会計は全て認定されたが賛否が分かれた（一般会計は賛成12・反対5、国保・介護・下水道は賛成14・反対3、後期高齢者は賛成15・反対2。議長は採決に加わらない）。議会だよりは「令和7年度5会計決算を賛成多数で認定」と報じた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-5",
+          "number": "第62号議案",
+          "title": "令和7年度綾瀬市公共下水道事業会計決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成14・反対3",
+          "discussion": "令和7年度決算5会計は全て認定されたが賛否が分かれた（一般会計は賛成12・反対5、国保・介護・下水道は賛成14・反対3、後期高齢者は賛成15・反対2。議長は採決に加わらない）。議会だよりは「令和7年度5会計決算を賛成多数で認定」と報じた。",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-6",
+          "number": "第63号議案",
+          "title": "工事請負契約の締結について（令和8年度（仮称）吉岡コミュニティ供用施設建設工事（建築））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-7",
+          "number": "第64号議案",
+          "title": "工事請負契約の変更について（令和7年度（仮称）早川コミュニティ供用施設建設工事（建築））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-8",
+          "number": "第65号議案",
+          "title": "令和8年度綾瀬市一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成15・反対2",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-9",
+          "number": "第66号議案",
+          "title": "令和8年度綾瀬市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-10",
+          "number": "第67号議案",
+          "title": "令和8年度綾瀬市介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-11",
+          "number": "第68号議案",
+          "title": "令和8年度綾瀬市後期高齢者医療事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-12",
+          "number": "第69号議案",
+          "title": "綾瀬市教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-13",
+          "number": "意見書案第5号",
+          "title": "非核三原則の尊重と堅持を求める意見書",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成11・反対6",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-14",
+          "number": "意見書案第6号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める意見書",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-15",
+          "number": "陳情第49号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びに行き届いた教育の実現を求める陳情",
+          "result": "趣旨了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "総務教育常任委員会・全員",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-16",
+          "number": "陳情第50号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "趣旨不了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "市民福祉常任委員会・少数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-17",
+          "number": "陳情第51号",
+          "title": "綾瀬市議会の議員定数削減に反対し、現定数の維持を求める陳情",
+          "result": "趣旨不了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "議会運営委員会・少数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-18",
+          "number": "陳情第52号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
+          "result": "趣旨了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "市民福祉常任委員会・多数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-19",
+          "number": "陳情第53号",
+          "title": "綾瀬市議会の議員定数の維持を求める陳情書",
+          "result": "趣旨不了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "議会運営委員会・少数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        },
+        {
+          "id": "2026-09-regular-20",
+          "number": "陳情第54号",
+          "title": "綾瀬市議会議員定数削減に関する陳情書",
+          "result": "趣旨了承（委員会審査）",
+          "detailStatus": "pending",
+          "summary": "議会運営委員会・多数",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "岡徳行",
+          "kind": "一般質問",
+          "topic": "公共施設再編・市社協への支援等（議会だより断片より）",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "上田博之",
+          "kind": "一般質問",
+          "topic": "中学校部活動の地域展開と子どもの権利・公費負担、学校給食無償化等",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "安藤多惠子",
+          "kind": "一般質問",
+          "topic": "中心市街地活性化・道の駅構想、シティプロモーション等",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "笠間功治",
+          "kind": "一般質問",
+          "topic": "地域クラブ活動の地域展開の進捗・指導者確保、ふるさと寄附等",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "古郡敏正",
+          "kind": "一般質問",
+          "topic": "ヤングケアラー支援（早期発見・認知度向上）等",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "三谷小鶴",
+          "kind": "一般質問",
+          "topic": "熱中症対策、夏休み中の子どもの居場所、高齢者世帯への住宅用火災警報器等",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "石井麻理",
+          "kind": "一般質問",
+          "topic": "女性の起業・セカンドキャリア支援、子どもの目の健康等",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "野田広吉",
+          "kind": "一般質問",
+          "topic": "学校プールの在り方・民間プール活用による水泳授業、車中泊避難等",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "天笠哲史",
+          "kind": "一般質問",
+          "topic": "道路の維持管理・破損通報、側溝清掃等",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "畑井陽子",
+          "kind": "一般質問",
+          "topic": "へそ祭りの評価・今後等",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "金江大志",
+          "kind": "一般質問",
+          "topic": "中学校給食費無償化、教材費無償化、包括的性教育等",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "成田龍二",
+          "kind": "一般質問",
+          "topic": "少子化対策の優先度、学習用端末の有害コンテンツ制限等",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "越川好昭",
+          "kind": "一般質問",
+          "topic": "介護保険制度の存続・保険料等",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "福田久美子",
+          "kind": "一般質問",
+          "topic": "地域医療体制・病院誘致、中心市街地再編等",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        },
+        {
+          "member": "古市正",
+          "kind": "一般質問",
+          "topic": "近隣市との図書館広域連携、災害時連携、防災啓発・長期休業中の学習支援等",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/soshiki/gikaijimukyoku/shigikaidayori/25/23824.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24098.html"
+      ],
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-29",
+      "notes": "一般質問の通告題名そのものは公式資料で確認できなかったため、あやせ市議会だより第213号の問答から確認できた範囲の要旨を項目として掲載しています。会議録公開後に通告一覧で差し替えます。"
+    },
+    {
+      "id": "2026-12-regular",
+      "name": "令和8年12月定例会",
+      "type": "定例会",
+      "status": "ongoing",
+      "overview": "市道路線の廃止・認定46件、指定管理者の指定5件、補正予算など市長提出議案68件と報告2件、陳情7件を審議中。最終日12月16日には議員定数20人から18人への削減など議員提出議案5件と意見書案3件の採決が予定されている。調査時点（12月14日）では大半が未議決。",
+      "bills": [
+        {
+          "id": "2026-12-regular-1",
+          "number": "第70号議案",
+          "title": "綾瀬市高齢者デイサービスセンター条例を廃止する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-2",
+          "number": "第71号議案",
+          "title": "綾瀬市放課後児童クラブ条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-3",
+          "number": "第72号議案",
+          "title": "綾瀬市火災予防条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-4",
+          "number": "第73号議案",
+          "title": "工事請負契約の変更について（令和7年度綾瀬市立綾瀬中学校A棟空調設備機能復旧工事（機械））",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "最終日（12月16日）議事日程にないため初日に処理されたとみられるが、公式審議結果は未確認",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-5",
+          "number": "第74号議案",
+          "title": "指定管理者の指定について（綾瀬市落合ふれあいの家）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-6",
+          "number": "第75号議案",
+          "title": "指定管理者の指定について（綾瀬市障害者自立支援センターばらの里）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-7",
+          "number": "第76号議案",
+          "title": "指定管理者の指定について（綾瀬市障害者自立支援センター希望の家）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-8",
+          "number": "第77号議案",
+          "title": "指定管理者の指定について（綾瀬市立中央公民館早園コミュニティプラザ）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-9",
+          "number": "第78号議案",
+          "title": "指定管理者の指定について（綾瀬市民スポーツセンター等のスポーツ施設等）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-10",
+          "number": "第79号議案",
+          "title": "市道路線の廃止について（市道1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-11",
+          "number": "第80号議案",
+          "title": "市道路線の廃止について（市道3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-12",
+          "number": "第81号議案",
+          "title": "市道路線の廃止について（市道5号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-13",
+          "number": "第82号議案",
+          "title": "市道路線の廃止について（市道7号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-14",
+          "number": "第83号議案",
+          "title": "市道路線の廃止について（市道10号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-15",
+          "number": "第84号議案",
+          "title": "市道路線の廃止について（市道12号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-16",
+          "number": "第85号議案",
+          "title": "市道路線の廃止について（市道13-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-17",
+          "number": "第86号議案",
+          "title": "市道路線の廃止について（市道14-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-18",
+          "number": "第87号議案",
+          "title": "市道路線の廃止について（市道138号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-19",
+          "number": "第88号議案",
+          "title": "市道路線の廃止について（市道229号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-20",
+          "number": "第89号議案",
+          "title": "市道路線の廃止について（市道325号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-21",
+          "number": "第90号議案",
+          "title": "市道路線の廃止について（市道325-2号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-22",
+          "number": "第91号議案",
+          "title": "市道路線の廃止について（市道911号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-23",
+          "number": "第92号議案",
+          "title": "市道路線の廃止について（市道911-4号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-24",
+          "number": "第93号議案",
+          "title": "市道路線の廃止について（市道913-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-25",
+          "number": "第94号議案",
+          "title": "市道路線の廃止について（市道913-2号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-26",
+          "number": "第95号議案",
+          "title": "市道路線の廃止について（市道913-3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-27",
+          "number": "第96号議案",
+          "title": "市道路線の廃止について（市道950号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-28",
+          "number": "第97号議案",
+          "title": "市道路線の廃止について（市道1217号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-29",
+          "number": "第98号議案",
+          "title": "市道路線の廃止について（市道1258号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-30",
+          "number": "第99号議案",
+          "title": "市道路線の廃止について（市道1552-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-31",
+          "number": "第100号議案",
+          "title": "市道路線の廃止について（市道1558-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-32",
+          "number": "第101号議案",
+          "title": "市道路線の廃止について（市道1573-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-33",
+          "number": "第102号議案",
+          "title": "市道路線の廃止について（市道1629-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-34",
+          "number": "第103号議案",
+          "title": "市道路線の廃止について（市道1629-2号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-35",
+          "number": "第104号議案",
+          "title": "市道路線の廃止について（市道1716号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-36",
+          "number": "第105号議案",
+          "title": "市道路線の認定について（市道1級1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-37",
+          "number": "第106号議案",
+          "title": "市道路線の認定について（市道1級2号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-38",
+          "number": "第107号議案",
+          "title": "市道路線の認定について（市道1級3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-39",
+          "number": "第108号議案",
+          "title": "市道路線の認定について（市道1級4号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-40",
+          "number": "第109号議案",
+          "title": "市道路線の認定について（市道2級1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-41",
+          "number": "第110号議案",
+          "title": "市道路線の認定について（市道2級2号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-42",
+          "number": "第111号議案",
+          "title": "市道路線の認定について（市道2級3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-43",
+          "number": "第112号議案",
+          "title": "市道路線の認定について（市道2級4号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-44",
+          "number": "第113号議案",
+          "title": "市道路線の認定について（市道2級5号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-45",
+          "number": "第114号議案",
+          "title": "市道路線の認定について（市道2級6号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-46",
+          "number": "第115号議案",
+          "title": "市道路線の認定について（市道2級7号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-47",
+          "number": "第116号議案",
+          "title": "市道路線の認定について（市道2級8号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-48",
+          "number": "第117号議案",
+          "title": "市道路線の認定について（市道2級9号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-49",
+          "number": "第118号議案",
+          "title": "市道路線の認定について（市道2級10号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-50",
+          "number": "第119号議案",
+          "title": "市道路線の認定について（市道13-3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-51",
+          "number": "第120号議案",
+          "title": "市道路線の認定について（市道138-3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-52",
+          "number": "第121号議案",
+          "title": "市道路線の認定について（市道229-3号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-53",
+          "number": "第122号議案",
+          "title": "市道路線の認定について（市道1217-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-54",
+          "number": "第123号議案",
+          "title": "市道路線の廃止について（市道1035号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-55",
+          "number": "第124号議案",
+          "title": "市道路線の認定について（市道1035-1号線）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-56",
+          "number": "第125号議案",
+          "title": "令和8年度綾瀬市一般会計補正予算（第3号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-57",
+          "number": "第126号議案",
+          "title": "令和8年度綾瀬市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-58",
+          "number": "第127号議案",
+          "title": "令和8年度綾瀬市介護保険事業特別会計補正予算（第2号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-59",
+          "number": "第128号議案",
+          "title": "令和8年度綾瀬市公共下水道事業会計補正予算（第2号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-60",
+          "number": "第129号議案",
+          "title": "綾瀬市一般職の職員の給与に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-61",
+          "number": "第130号議案",
+          "title": "綾瀬市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-62",
+          "number": "第131号議案",
+          "title": "綾瀬市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-63",
+          "number": "第132号議案",
+          "title": "綾瀬市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-64",
+          "number": "第133号議案",
+          "title": "令和8年度綾瀬市一般会計補正予算（第4号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-65",
+          "number": "第134号議案",
+          "title": "令和8年度綾瀬市国民健康保険事業特別会計補正予算（第3号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-66",
+          "number": "第135号議案",
+          "title": "令和8年度綾瀬市介護保険事業特別会計補正予算（第3号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-67",
+          "number": "第136号議案",
+          "title": "令和8年度綾瀬市公共下水道事業会計補正予算（第3号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-68",
+          "number": "第137号議案",
+          "title": "令和8年度綾瀬市一般会計補正予算（第5号）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
+        },
+        {
+          "id": "2026-12-regular-69",
+          "number": "第9号報告",
+          "title": "専決処分の報告について（綾瀬市認可地縁団体に関する印鑑条例の一部を改正する条例）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "11月26日議事日程に掲載",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-70",
+          "number": "第10号報告",
+          "title": "専決処分の報告について（綾瀬市下水道条例の一部を改正する条例）",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "11月26日議事日程に掲載",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-71",
+          "number": "陳情第55号",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-72",
+          "number": "陳情第56号",
+          "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引上げを求める陳情書",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-73",
+          "number": "陳情第57号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-74",
+          "number": "陳情第58号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-75",
+          "number": "陳情第59号",
+          "title": "物流倉庫建設条件の適正化と道路整備に関する陳情",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-76",
+          "number": "陳情第60号",
+          "title": "物流施設建設に伴う道路整備に関する陳情",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-77",
+          "number": "陳情第61号",
+          "title": "スポーツ課の陳情対応改善を求める陳情",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        },
+        {
+          "id": "2026-12-regular-78",
+          "number": "議員提出議案第1号",
+          "title": "綾瀬市議会政務活動費の交付に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "政務活動費月額12,500円を20,000円に改め令和9年4月1日施行。12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-79",
+          "number": "議員提出議案第2号",
+          "title": "綾瀬市議会議員の議員報酬等の特例に関する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "長期欠席時の報酬・期末手当減額と逮捕等の場合の一時差止めを新設。12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-80",
+          "number": "議員提出議案第3号",
+          "title": "綾瀬市議会議員定数条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "議員定数20人を18人に削減し、公布日以後初めて告示される一般選挙から施行。12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-81",
+          "number": "議員提出議案第4号",
+          "title": "綾瀬市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "議長546,000円・副議長449,000円・議員419,000円（月額）、令和9年4月1日施行。12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-82",
+          "number": "議員提出議案第5号",
+          "title": "綾瀬市議会の個人情報の保護に関する条例の一部を改正する条例",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "個人情報保護法改正に伴う改正、令和9年1月17日施行。12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-83",
+          "number": "意見書案第7号",
+          "title": "国に私学助成の拡充を求める意見書",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-84",
+          "number": "意見書案第8号",
+          "title": "神奈川県に私学助成の拡充を求める意見書",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        },
+        {
+          "id": "2026-12-regular-85",
+          "number": "意見書案第9号",
+          "title": "子供を守るためのスマートフォン及びSNS対策の強化を求める意見書",
+          "result": "未議決（12月16日最終日に採決予定）",
+          "detailStatus": "pending",
+          "summary": "12月16日提出・採決予定",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "岡徳行",
+          "kind": "一般質問",
+          "topic": "下水道汚泥の堆肥化推進について／生活インフラの維持管理に携わる人材確保と育成について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "安藤多惠子",
+          "kind": "一般質問",
+          "topic": "へそ祭りの未来と展望について／定住促進の考え方について／市長部局と教育委員会との連携について",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "笠間功治",
+          "kind": "一般質問",
+          "topic": "インターチェンジ開通後の市内道路の整備状況と安全対策・渋滞対策について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "古郡敏正",
+          "kind": "一般質問",
+          "topic": "公共施設再編について／DX推進状況と今後の窓口対応について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "石井麻理",
+          "kind": "一般質問",
+          "topic": "学校現場の課題解決に向けた「スクールロイヤー」の導入及び「外国につながる児童・生徒への日本語プレクラス」の創設について／文化芸術を通じた共生社会の実現について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "三谷小鶴",
+          "kind": "一般質問",
+          "topic": "高齢者が住み慣れた地域で安心して暮らし続けるための支援について／医療的ケア児・者及び重症心身障がい児・者とその家族への支援について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "金江大志",
+          "kind": "一般質問",
+          "topic": "持続可能な財政運営と市有財産の有効活用について／小中学校における修学旅行及び宿泊学習の保護者負担軽減について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "天笠哲史",
+          "kind": "一般質問",
+          "topic": "市内交通事故発生状況から考える事故防止対策について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "越川好昭",
+          "kind": "一般質問",
+          "topic": "中学校部活動の地域展開について／多文化共生について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "畑井陽子",
+          "kind": "一般質問",
+          "topic": "部活動の地域展開～子どもの権利と教育の機会均等について～／地域のつながりと支え合いについて",
+          "faction": "あやせ未来会議",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "野田広吉",
+          "kind": "一般質問",
+          "topic": "綾瀬スマートIC活用による地域経済の活性化と、市民生活を支える公共交通網の強化について",
+          "faction": "公明党",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "成田龍二",
+          "kind": "一般質問",
+          "topic": "妊娠中の支援からファミサポを活用しないか／綾瀬市のラーケーションの活用について",
+          "faction": "無会派",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "上田博之",
+          "kind": "一般質問",
+          "topic": "安心して暮らせる環境を壊す巨大物流倉庫建設阻止を／屋内温水プール建設で市民利用と学校水泳授業活用を",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "古市正",
+          "kind": "一般質問",
+          "topic": "太陽光パネルの再資源化を／2027年末の蛍光灯製造終了の問題について",
+          "faction": "志政あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        },
+        {
+          "member": "福田久美子",
+          "kind": "一般質問",
+          "topic": "緑を守り、育てるまちづくりについて／高齢者施策に人権の視点を",
+          "faction": "日本共産党あやせ",
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261202press1.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+      ],
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-16",
+      "notes": "開催中のため、12月16日最終日の採決結果・陳情審査結果・会議録は未公表です。未議決分はその旨を表示しています。第73号議案（工事請負契約の変更）は最終日議事日程になく初日処理とみられますが、公式審議結果を確認できていません。一般質問は通告項目のみで、答弁要旨は議会だより次号（令和9年2月15日予定）・会議録の公表後に追加します。"
+    },
+    {
+      "id": "2027-03-regular",
+      "name": "令和9年3月定例会",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "公式の定例会日程（令和7年12月現在）で令和9年2月25日から3月22日までと示されている。資料は未掲載。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/kaiginonittei_ippanshitsumontsukoku/19015.html"
+      ],
+      "startDate": "2027-02-25",
+      "endDate": "2027-03-22",
+      "notes": "開催予定としてのみ掲載し、資料は入れていません。"
+    }
+  ],
+  "members": [
+    {
+      "name": "齊藤慶吾",
+      "faction": "志政あやせ",
+      "role": "議長"
+    },
+    {
+      "name": "内山恵子",
+      "faction": "公明党",
+      "role": "副議長"
+    },
+    {
+      "name": "古郡敏正",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "笠間功治",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "石井麻理",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "天笠哲史",
+      "faction": "公明党"
+    },
+    {
+      "name": "野田広吉",
+      "faction": "公明党"
+    },
+    {
+      "name": "岡徳行",
+      "faction": "無会派"
+    },
+    {
+      "name": "成田龍二",
+      "faction": "無会派"
+    },
+    {
+      "name": "越川好昭",
+      "faction": "無会派"
+    },
+    {
+      "name": "金江大志",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "古市正",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "三谷小鶴",
+      "faction": "公明党"
+    },
+    {
+      "name": "畑井陽子",
+      "faction": "あやせ未来会議"
+    },
+    {
+      "name": "上田博之",
+      "faction": "日本共産党あやせ"
+    },
+    {
+      "name": "福田久美子",
+      "faction": "日本共産党あやせ"
+    },
+    {
+      "name": "武藤俊宏",
+      "faction": "志政あやせ"
+    },
+    {
+      "name": "安藤多惠子",
+      "faction": "あやせ未来会議"
+    }
+  ],
+  "memberNote": "定数20人・現員18人・欠員2人。議長は齊藤慶吾、副議長は内山恵子（令和8年5月12日の5月臨時会で選出）。欠員は、橘川佳彦・佐竹百里両議員が令和6年6月24日付で辞職し市長選挙に立候補したことによるもので、議席17・19番が空席です。会派は令和7年5月13日現在の公式会派別名簿に基づきます（志政あやせ7、公明党4、あやせ未来会議2、日本共産党あやせ2、無会派3）。",
+  "sources": [
+    {
+      "label": "綾瀬市議会 議事日程・議案など（令和8年分）",
+      "url": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/index.html"
+    },
+    {
+      "label": "綾瀬市議会 会議の日程・一般質問通告",
+      "url": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/kaiginonittei_ippanshitsumontsukoku/19015.html"
+    },
+    {
+      "label": "綾瀬市議会 議員・役職・会派別名簿",
+      "url": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/giin_yakushoku_kaihabetsumeibo/9282.html"
+    }
+  ]
+}
