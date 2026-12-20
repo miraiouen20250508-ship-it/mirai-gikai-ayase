@@ -14,16 +14,18 @@
           "number": "第1号議案",
           "title": "専決処分の承認について（令和7年度綾瀬市一般会計補正予算（第8号））",
           "result": "承認",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23984.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=287&schedule_id=2&is_search=false&view_years=2026",
+          "detail": "令和8年1月23日の1月臨時会に提出された承認議案で、衆議院議員総選挙・最高裁判所裁判官国民審査の執行経費について、市長が1月16日に専決処分した令和7年度一般会計補正予算（第8号）の承認を求めたものです。歳入歳出それぞれ5,046万5千円を追加し、総額は377億8,504万7千円となりました。歳入は県支出金と繰越金、歳出は総務費の選挙費で、ポスター掲示場や投開票機器、職員時間外勤務手当、会計年度任用職員報酬などが含まれます。\n本会議では質疑はなく、越川議員と武藤議員の賛成討論がありました。委員会への付託はなく、採決は起立全員で承認されました。議員別の賛否は議会だよりで確認できなかったため、人数は掲載していません。"
         },
         {
           "id": "2026-01-extra-2",
           "number": "第2号議案",
           "title": "令和7年度綾瀬市一般会計補正予算（第9号）",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/23984.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=287&schedule_id=2&is_search=false&view_years=2026",
+          "detail": "令和8年1月23日の1月臨時会に提出された令和7年度一般会計補正予算（第9号）で、国の物価高騰対応重点支援地方創生臨時交付金を活用した市民への給付などが内容です。歳入歳出それぞれ6億1,853万6千円を追加し、総額は384億358万3千円となりました。質疑への答弁では、交付金総額6億7,781万5千円のうち6億1,779万円を本事業へ充当し、対象は1月1日現在の住民約8.4万人で、電子給付6,000円＋500円相当との説明がありました。事業の実施期間を確保するため繰越明許費も設定されています。\n本会議では対象者数や給付方法、交付金の充当額、実施時期などについて質疑と答弁がありました。委員会への付託はなく、採決は起立全員で原案可決されました。議員別の賛否は議会だよりで確認できなかったため、人数は掲載していません。"
         }
       ],
       "questions": [],
@@ -45,145 +47,181 @@
           "number": "第3号議案",
           "title": "令和8年度綾瀬市一般会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "discussion": "一般会計367億3千万円（前年度比0.2％減、過去最大だった前年度に次ぐ水準）。市税は4.3％増の約146億9千万円を見込む一方、市債は58.5％減。委員会審査では各常任委員会とも賛成多数で原案可決とされ、意見が分かれた。",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された令和8年度一般会計予算で、総額は367億3,000万円、前年度比8,000万円減（0.2％減）でした（あやせ市議会だより第211号）。歳入の中心は市税146億9,235万円（40.0％）で、歳出では扶助費106億5,324万円、公債費19億9,475万円、積立金4億3,244万円などが計上されました。\n本会議では予算など8件の一括質疑で天笠・古郡・野田・笠間議員らが質疑し、執行部が答弁しました。総務教育・市民福祉・経済建設の各常任委員会へ分割付託され、いずれも可決すべきものと報告されました（委員会内の賛否内訳は会議録で確認できませんでした）。3月23日の本会議では上田議員の反対討論と古郡議員の賛成討論があり、採決は起立多数、議会だよりの審議結果一覧表では賛成12・反対5で原案可決されました。",
+          "vote": "賛成12・反対5"
         },
         {
           "id": "2026-03-regular-2",
           "number": "第4号議案",
           "title": "令和8年度綾瀬市国民健康保険事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された令和8年度国民健康保険事業特別会計予算で、総額は78億3,500万円、前年度比2,900万円増（0.4％増）でした（あやせ市議会だより第211号）。歳入歳出の内訳は、会議録の提案説明と議会だよりでは確認できませんでした。\n本会議では一般会計予算などと一括して質疑が行われ、市民福祉常任委員会で審査されました。委員会は可決すべきものと報告し（委員会内の賛否内訳は会議録で確認できませんでした）、3月23日の本会議では上田議員の反対討論と古郡議員の賛成討論を経て、起立多数、議会だよりでは賛成14・反対3で原案可決されました。",
+          "vote": "賛成14・反対3"
         },
         {
           "id": "2026-03-regular-3",
           "number": "第5号議案",
           "title": "令和8年度綾瀬市介護保険事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された令和8年度介護保険事業特別会計予算で、総額は77億6,700万円、前年度比5億4,400万円増（7.5％増）でした（あやせ市議会だより第211号）。歳入歳出の内訳は、会議録の提案説明と議会だよりでは確認できませんでした。\n本会議では一般会計予算などと一括して質疑が行われ、市民福祉常任委員会で審査されました。委員会は可決すべきものと報告し（委員会内の賛否内訳は会議録で確認できませんでした）、3月23日の本会議では上田議員の反対討論と古郡議員の賛成討論を経て、起立多数、議会だよりでは賛成14・反対3で原案可決されました。",
+          "vote": "賛成14・反対3"
         },
         {
           "id": "2026-03-regular-4",
           "number": "第6号議案",
           "title": "令和8年度綾瀬市後期高齢者医療事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された令和8年度後期高齢者医療事業特別会計予算で、総額は19億7,100万円、前年度比2億5,700万円増（15.0％増）でした（あやせ市議会だより第211号）。歳入歳出の内訳は、会議録の提案説明と議会だよりでは確認できませんでした。\n本会議では一般会計予算などと一括して質疑が行われ、市民福祉常任委員会で審査されました。委員会は可決すべきものと報告し（委員会内の賛否内訳は会議録で確認できませんでした）、3月23日の本会議では上田議員の反対討論と古郡議員の賛成討論を経て、起立多数、議会だよりでは賛成14・反対3で原案可決されました。",
+          "vote": "賛成14・反対3"
         },
         {
           "id": "2026-03-regular-5",
           "number": "第7号議案",
           "title": "令和8年度綾瀬市公共下水道事業会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された令和8年度公共下水道事業会計予算です。収益的収入は29億4,215万円（前年度比96万円減）、収益的支出は26億2,813万円（同2,775万円減、1.0％減）、資本的収入は6億8,968万円（同2億6,097万円増、60.9％増）、資本的支出は14億8,485万円（同2億6,520万円増、21.7％増）でした（あやせ市議会だより第211号）。\n本会議では一般会計予算などと一括して質疑が行われ、経済建設常任委員会で審査されました。委員会は可決すべきものと報告し（委員会内の賛否内訳は会議録で確認できませんでした）、3月23日の本会議では上田議員の反対討論と古郡議員の賛成討論を経て、起立多数、議会だよりでは賛成13・反対4で原案可決されました。",
+          "vote": "賛成13・反対4"
         },
         {
           "id": "2026-03-regular-6",
           "number": "第8号議案",
           "title": "綾瀬市行政手続条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された行政手続条例の一部改正で、行政手続における情報通信技術の活用等に伴う改正として提案されました。施行日や条文の具体的内容は、会議録の提案説明・補足説明と議会だよりでは確認できませんでした。\n総務教育常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議では上田議員の反対討論がありました。3月23日の採決は起立多数、あやせ市議会だより第211号の審議結果一覧表では賛成15・反対2で原案可決されました。",
+          "vote": "賛成15・反対2"
         },
         {
           "id": "2026-03-regular-7",
           "number": "第9号議案",
           "title": "綾瀬市一般職の職員の給与に関する条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された一般職の職員の給与に関する条例の一部改正で、人事院勧告等を踏まえた給与改定として予算など8件と一括して提案されました。給料表や手当の具体的な改定額・率は、会議録の提案説明と議会だよりでは確認できませんでした。本会議では予算などと一括して質疑が行われました。\n総務教育常任委員会で審査され、委員長報告では質疑はなかったとされました。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-8",
           "number": "第10号議案",
           "title": "綾瀬市職員定数条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された職員定数条例の一部改正で、職員定数の見直しとして提案されました。定数の具体的な人数や増減は、会議録の提案説明と議会だよりでは確認できませんでした。\n総務教育常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-9",
           "number": "第11号議案",
           "title": "綾瀬市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正で、非常勤特別職の報酬額等の改定として予算などと一括して提案されました。具体的な報酬額は、会議録の提案説明と議会だよりでは確認できませんでした。本会議では予算などと一括して質疑が行われました。\n総務教育常任委員会で審査され、委員長報告では質疑はなかったとされました。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-10",
           "number": "第12号議案",
           "title": "綾瀬市市税条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された市税条例の一部改正で、地方税法等の改正に伴う改正として提案され、寄附金税額控除等に関する規定の整備が含まれる旨が提案説明で示されました。税率や控除額等の具体的な数値は、会議録の提案説明と議会だよりでは確認できませんでした。\n総務教育常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-11",
           "number": "第13号議案",
           "title": "綾瀬市障害者愛護手当支給条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された障害者愛護手当支給条例の一部改正で、支給要件や支給額等に関する改正として予算などと一括して提案されました。具体的な金額や要件の変更内容は、会議録の提案説明と議会だよりでは確認できませんでした。本会議では予算などと一括して質疑が行われました。\n市民福祉常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議では上田議員の反対討論がありました。3月23日の採決は起立多数、あやせ市議会だより第211号の審議結果一覧表では賛成15・反対2で原案可決されました。",
+          "vote": "賛成15・反対2"
         },
         {
           "id": "2026-03-regular-12",
           "number": "第14号議案",
           "title": "綾瀬市介護保険条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された介護保険条例の一部改正で、介護保険料の減免等の特例に関する改正として提案されました。対象期間や減免割合等の具体的な数値は、会議録の提案説明と議会だよりでは確認できませんでした。\n市民福祉常任委員会で審査され、可決すべきものと報告されました（委員会審査の質疑の有無や委員会内の賛否内訳は会議録で確認できませんでした）。本会議では上田議員の反対討論があり、3月23日の採決は起立多数、あやせ市議会だより第211号の審議結果一覧表では賛成15・反対2で原案可決されました。",
+          "vote": "賛成15・反対2"
         },
         {
           "id": "2026-03-regular-13",
           "number": "第15号議案",
           "title": "綾瀬市国民健康保険税条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された国民健康保険税条例の一部改正で、子ども・子育て支援納付金の創設に伴い、国民健康保険税に同納付金分を加える改正として提案されました。税率や課税限度額等の具体的な数値は、会議録の提案説明と議会だよりでは確認できませんでした。\n市民福祉常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議では上田議員の反対討論がありました。3月23日の採決は起立多数、あやせ市議会だより第211号の審議結果一覧表では賛成13・反対4で原案可決されました。",
+          "vote": "賛成13・反対4"
         },
         {
           "id": "2026-03-regular-14",
           "number": "第16号議案",
           "title": "綾瀬市保育料条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された保育料条例の一部改正です。改正点の具体的内容や金額、施行日は、会議録の提案説明と議会だよりでは確認できませんでした。\n市民福祉常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議では上田議員の反対討論がありました。3月23日の採決は起立多数、あやせ市議会だより第211号の審議結果一覧表では賛成15・反対2で原案可決されました。",
+          "vote": "賛成15・反対2"
         },
         {
           "id": "2026-03-regular-15",
           "number": "第17号議案",
           "title": "綾瀬市子ども・子育て会議条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された子ども・子育て会議条例の一部改正で、子ども・子育て会議の委員構成等に関する改正として提案されました。具体的な委員数や構成の変更は、会議録の提案説明と議会だよりでは確認できませんでした。\n市民福祉常任委員会で審査され、委員長報告では質疑はなかったとされました。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-16",
           "number": "第18号議案",
           "title": "綾瀬市火災予防条例の一部を改正する条例",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された火災予防条例の一部改正で、火災予防に関する基準等の改正として提案されました。具体的な改正点や施行日は、会議録の提案説明と議会だよりでは確認できませんでした。\n市民福祉常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-17",
           "number": "第19号議案",
           "title": "和解について",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された和解についての議案で、市が当事者となる和解の締結について提案されました。相手方や和解金額等の具体的内容は、会議録の提案説明と議会だよりでは確認できませんでした。\n総務教育常任委員会で審査され、委員長報告では審査で質疑があったとされましたが、個別の問答は会議録で確認できませんでした。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-18",
           "number": "第20号議案",
           "title": "市道路線の廃止について（R274）",
           "result": "原案可決",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/260323press.pdf"
+          "detailStatus": "ready",
+          "sourceUrl": "https://ssp.kaigiroku.net/tenant/ayase/MinuteView.html?council_id=288&schedule_id=6&is_search=false&view_years=2026",
+          "detail": "令和8年3月定例会に提出された市道R274号線の廃止についての議案です。廃止理由や区間、延長等の具体的内容は、会議録の提案説明と議会だよりでは確認できませんでした。\n経済建設常任委員会で審査され、委員長報告では質疑はなかったとされました。委員会は可決すべきものと報告しました（委員会内の賛否内訳は会議録で確認できませんでした）。本会議での討論はありませんでした。3月23日の採決は起立全員、あやせ市議会だより第211号の審議結果一覧表では賛成17・反対0で原案可決されました。",
+          "vote": "賛成17・反対0"
         },
         {
           "id": "2026-03-regular-19",
