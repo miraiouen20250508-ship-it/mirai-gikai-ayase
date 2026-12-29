@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年",
-  "yearOverview": "令和8年は定例会4回・臨時会2回の計6会期があり、12月定例会（11月26日〜12月16日）は開催中です。令和9年3月定例会は開催予定としてのみ触れています。\n3月定例会では一般会計367億3千万円（前年度比0.2％減）の当初予算を審議し、非核三原則の堅持や国保財政への国庫負担増額を求める意見書案、中東地域の早期事態収拾を求める決議案が否決されました。9月定例会では令和7年度決算5会計が賛否の分かれる中で認定され、議員定数の削減・維持をめぐる陳情が審査されました。12月定例会では市道路線の廃止・認定46件や指定管理者の指定のほか、議員定数を20人から18人へ削減する議員提出議案などが最終日に採決予定です。\n上程は議案・諮問・報告・意見書案・決議案・議員提出議案・陳情など計169件（請願は公式一覧で確認できていません）。一般質問は定例会4回で延べ59人（全員一問一答方式）で、代表質疑の区分は公式資料で確認できないため全て一般質問として扱っています。議員ごとの賛否は議会だよりで公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
+  "yearOverview": "令和8年は定例会4回・臨時会2回の計6会期があり、12月定例会（11月26日〜12月16日）は閉会しました。令和9年3月定例会は開催予定としてのみ触れています。\n3月定例会では一般会計367億3千万円（前年度比0.2％減）の当初予算を審議し、非核三原則の堅持や国保財政への国庫負担増額を求める意見書案、中東地域の早期事態収拾を求める決議案が否決されました。9月定例会では令和7年度決算5会計が賛否の分かれる中で認定され、議員定数の削減・維持をめぐる陳情が審査されました。12月定例会では市道路線の廃止・認定46件や指定管理者の指定など市長提出議案68件と、議員定数を20人から18人へ削減する議員提出議案を含む議員提出議案5件・意見書案3件がいずれも原案可決されました。一般質問の答弁要旨は、12月定例会分の議会だより・会議録が未公表のため通告項目のみを掲載し、公表後に追加します。\n上程は議案・諮問・報告・意見書案・決議案・議員提出議案・陳情など計169件（請願は公式一覧で確認できていません）。一般質問は定例会4回で延べ59人（全員一問一答方式）で、代表質疑の区分は公式資料で確認できないため全て一般質問として扱っています。議員ごとの賛否は議会だよりで公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
   "sessions": [
     {
       "id": "2026-01-extra",
@@ -1169,718 +1169,772 @@
       "id": "2026-12-regular",
       "name": "令和8年12月定例会",
       "type": "定例会",
-      "status": "ongoing",
-      "overview": "市道路線の廃止・認定46件、指定管理者の指定5件、補正予算など市長提出議案68件と報告2件、陳情7件を審議中。最終日12月16日には議員定数20人から18人への削減など議員提出議案5件と意見書案3件の採決が予定されている。調査時点（12月14日）では大半が未議決。",
+      "status": "held",
+      "overview": "市道路線の廃止・認定46件、指定管理者の指定5件、補正予算など市長提出議案68件と、議員定数20人から18人への削減など議員提出議案5件、意見書案3件がいずれも原案可決された（第73号議案は11月26日、その他は12月16日）。陳情7件は委員会審査で、私学助成と物流施設の道路整備に関する4件が趣旨了承、医療・介護に関する2件が趣旨不了承、1件が取り下げ承認となった。",
       "bills": [
         {
           "id": "2026-12-regular-1",
           "number": "第70号議案",
           "title": "綾瀬市高齢者デイサービスセンター条例を廃止する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-2",
           "number": "第71号議案",
           "title": "綾瀬市放課後児童クラブ条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-3",
           "number": "第72号議案",
           "title": "綾瀬市火災予防条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-4",
           "number": "第73号議案",
           "title": "工事請負契約の変更について（令和7年度綾瀬市立綾瀬中学校A棟空調設備機能復旧工事（機械））",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "最終日（12月16日）議事日程にないため初日に処理されたとみられるが、公式審議結果は未確認",
+          "summary": "11月26日原案可決（初日）",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-5",
           "number": "第74号議案",
           "title": "指定管理者の指定について（綾瀬市落合ふれあいの家）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-6",
           "number": "第75号議案",
           "title": "指定管理者の指定について（綾瀬市障害者自立支援センターばらの里）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-7",
           "number": "第76号議案",
           "title": "指定管理者の指定について（綾瀬市障害者自立支援センター希望の家）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-8",
           "number": "第77号議案",
           "title": "指定管理者の指定について（綾瀬市立中央公民館早園コミュニティプラザ）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-9",
           "number": "第78号議案",
           "title": "指定管理者の指定について（綾瀬市民スポーツセンター等のスポーツ施設等）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-10",
           "number": "第79号議案",
           "title": "市道路線の廃止について（市道1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-11",
           "number": "第80号議案",
           "title": "市道路線の廃止について（市道3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-12",
           "number": "第81号議案",
           "title": "市道路線の廃止について（市道5号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-13",
           "number": "第82号議案",
           "title": "市道路線の廃止について（市道7号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-14",
           "number": "第83号議案",
           "title": "市道路線の廃止について（市道10号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-15",
           "number": "第84号議案",
           "title": "市道路線の廃止について（市道12号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-16",
           "number": "第85号議案",
           "title": "市道路線の廃止について（市道13-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-17",
           "number": "第86号議案",
           "title": "市道路線の廃止について（市道14-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-18",
           "number": "第87号議案",
           "title": "市道路線の廃止について（市道138号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-19",
           "number": "第88号議案",
           "title": "市道路線の廃止について（市道229号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-20",
           "number": "第89号議案",
           "title": "市道路線の廃止について（市道325号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-21",
           "number": "第90号議案",
           "title": "市道路線の廃止について（市道325-2号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-22",
           "number": "第91号議案",
           "title": "市道路線の廃止について（市道911号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-23",
           "number": "第92号議案",
           "title": "市道路線の廃止について（市道911-4号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-24",
           "number": "第93号議案",
           "title": "市道路線の廃止について（市道913-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-25",
           "number": "第94号議案",
           "title": "市道路線の廃止について（市道913-2号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-26",
           "number": "第95号議案",
           "title": "市道路線の廃止について（市道913-3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-27",
           "number": "第96号議案",
           "title": "市道路線の廃止について（市道950号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-28",
           "number": "第97号議案",
           "title": "市道路線の廃止について（市道1217号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-29",
           "number": "第98号議案",
           "title": "市道路線の廃止について（市道1258号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-30",
           "number": "第99号議案",
           "title": "市道路線の廃止について（市道1552-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-31",
           "number": "第100号議案",
           "title": "市道路線の廃止について（市道1558-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-32",
           "number": "第101号議案",
           "title": "市道路線の廃止について（市道1573-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-33",
           "number": "第102号議案",
           "title": "市道路線の廃止について（市道1629-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-34",
           "number": "第103号議案",
           "title": "市道路線の廃止について（市道1629-2号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-35",
           "number": "第104号議案",
           "title": "市道路線の廃止について（市道1716号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-36",
           "number": "第105号議案",
           "title": "市道路線の認定について（市道1級1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-37",
           "number": "第106号議案",
           "title": "市道路線の認定について（市道1級2号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-38",
           "number": "第107号議案",
           "title": "市道路線の認定について（市道1級3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-39",
           "number": "第108号議案",
           "title": "市道路線の認定について（市道1級4号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-40",
           "number": "第109号議案",
           "title": "市道路線の認定について（市道2級1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-41",
           "number": "第110号議案",
           "title": "市道路線の認定について（市道2級2号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-42",
           "number": "第111号議案",
           "title": "市道路線の認定について（市道2級3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-43",
           "number": "第112号議案",
           "title": "市道路線の認定について（市道2級4号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-44",
           "number": "第113号議案",
           "title": "市道路線の認定について（市道2級5号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-45",
           "number": "第114号議案",
           "title": "市道路線の認定について（市道2級6号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-46",
           "number": "第115号議案",
           "title": "市道路線の認定について（市道2級7号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-47",
           "number": "第116号議案",
           "title": "市道路線の認定について（市道2級8号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-48",
           "number": "第117号議案",
           "title": "市道路線の認定について（市道2級9号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-49",
           "number": "第118号議案",
           "title": "市道路線の認定について（市道2級10号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-50",
           "number": "第119号議案",
           "title": "市道路線の認定について（市道13-3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-51",
           "number": "第120号議案",
           "title": "市道路線の認定について（市道138-3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-52",
           "number": "第121号議案",
           "title": "市道路線の認定について（市道229-3号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-53",
           "number": "第122号議案",
           "title": "市道路線の認定について（市道1217-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-54",
           "number": "第123号議案",
           "title": "市道路線の廃止について（市道1035号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-55",
           "number": "第124号議案",
           "title": "市道路線の認定について（市道1035-1号線）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+          "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+          "summary": "12月16日原案可決"
         },
         {
           "id": "2026-12-regular-56",
           "number": "第125号議案",
           "title": "令和8年度綾瀬市一般会計補正予算（第3号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-57",
           "number": "第126号議案",
           "title": "令和8年度綾瀬市国民健康保険事業特別会計補正予算（第2号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-58",
           "number": "第127号議案",
           "title": "令和8年度綾瀬市介護保険事業特別会計補正予算（第2号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-59",
           "number": "第128号議案",
           "title": "令和8年度綾瀬市公共下水道事業会計補正予算（第2号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-60",
           "number": "第129号議案",
           "title": "綾瀬市一般職の職員の給与に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-61",
           "number": "第130号議案",
           "title": "綾瀬市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-62",
           "number": "第131号議案",
           "title": "綾瀬市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-63",
           "number": "第132号議案",
           "title": "綾瀬市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-64",
           "number": "第133号議案",
           "title": "令和8年度綾瀬市一般会計補正予算（第4号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-65",
           "number": "第134号議案",
           "title": "令和8年度綾瀬市国民健康保険事業特別会計補正予算（第3号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-66",
           "number": "第135号議案",
           "title": "令和8年度綾瀬市介護保険事業特別会計補正予算（第3号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-67",
           "number": "第136号議案",
           "title": "令和8年度綾瀬市公共下水道事業会計補正予算（第3号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-68",
           "number": "第137号議案",
           "title": "令和8年度綾瀬市一般会計補正予算（第5号）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日最終日に採決予定（調査時点12月14日は未議決）",
+          "summary": "12月16日原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgiji.pdf"
         },
         {
           "id": "2026-12-regular-69",
           "number": "第9号報告",
           "title": "専決処分の報告について（綾瀬市認可地縁団体に関する印鑑条例の一部を改正する条例）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "報告（公式結果表記は確認できず）",
           "detailStatus": "pending",
-          "summary": "11月26日議事日程に掲載",
+          "summary": "11月26日議事日程に掲載。審議結果一覧表に結果表記なし",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-70",
           "number": "第10号報告",
           "title": "専決処分の報告について（綾瀬市下水道条例の一部を改正する条例）",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "報告（公式結果表記は確認できず）",
           "detailStatus": "pending",
-          "summary": "11月26日議事日程に掲載",
+          "summary": "11月26日議事日程に掲載。審議結果一覧表に結果表記なし",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-71",
           "number": "陳情第55号",
           "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨不了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "市民福祉常任委員会・少数",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-72",
           "number": "陳情第56号",
           "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引上げを求める陳情書",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨不了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "市民福祉常任委員会・少数",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-73",
           "number": "陳情第57号",
           "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "総務教育常任委員会・全員",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-74",
           "number": "陳情第58号",
           "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "総務教育常任委員会・全員",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-75",
           "number": "陳情第59号",
           "title": "物流倉庫建設条件の適正化と道路整備に関する陳情",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "経済建設常任委員会・全員",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-76",
           "number": "陳情第60号",
           "title": "物流施設建設に伴う道路整備に関する陳情",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "趣旨了承（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "経済建設常任委員会・全員",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-77",
           "number": "陳情第61号",
           "title": "スポーツ課の陳情対応改善を求める陳情",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "取り下げ承認（委員会審査）",
           "detailStatus": "pending",
-          "summary": "委員会付託。審査結果は調査時点で未公表",
+          "summary": "市民福祉常任委員会",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
         },
         {
           "id": "2026-12-regular-78",
           "number": "議員提出議案第1号",
           "title": "綾瀬市議会政務活動費の交付に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "政務活動費月額12,500円を20,000円に改め令和9年4月1日施行。12月16日提出・採決予定",
+          "summary": "政務活動費月額12,500円を20,000円に改め令和9年4月1日施行。12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-79",
           "number": "議員提出議案第2号",
           "title": "綾瀬市議会議員の議員報酬等の特例に関する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "長期欠席時の報酬・期末手当減額と逮捕等の場合の一時差止めを新設。12月16日提出・採決予定",
+          "summary": "長期欠席時の報酬・期末手当減額と逮捕等の場合の一時差止めを新設。12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-80",
           "number": "議員提出議案第3号",
           "title": "綾瀬市議会議員定数条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "議員定数20人を18人に削減し、公布日以後初めて告示される一般選挙から施行。12月16日提出・採決予定",
+          "summary": "議員定数20人を18人に削減し、公布日以後初めて告示される一般選挙から施行。12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-81",
           "number": "議員提出議案第4号",
           "title": "綾瀬市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "議長546,000円・副議長449,000円・議員419,000円（月額）、令和9年4月1日施行。12月16日提出・採決予定",
+          "summary": "議長546,000円・副議長449,000円・議員419,000円（月額）、令和9年4月1日施行。12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-82",
           "number": "議員提出議案第5号",
           "title": "綾瀬市議会の個人情報の保護に関する条例の一部を改正する条例",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "個人情報保護法改正に伴う改正、令和9年1月17日施行。12月16日提出・採決予定",
+          "summary": "個人情報保護法改正に伴う改正、令和9年1月17日施行。12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-83",
           "number": "意見書案第7号",
           "title": "国に私学助成の拡充を求める意見書",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日提出・採決予定",
+          "summary": "12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-84",
           "number": "意見書案第8号",
           "title": "神奈川県に私学助成の拡充を求める意見書",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日提出・採決予定",
+          "summary": "12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         },
         {
           "id": "2026-12-regular-85",
           "number": "意見書案第9号",
           "title": "子供を守るためのスマートフォン及びSNS対策の強化を求める意見書",
-          "result": "未議決（12月16日最終日に採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "12月16日提出・採決予定",
+          "summary": "12月16日提出・原案可決",
           "sourceUrl": "https://www.city.ayase.kanagawa.jp/material/files/group/2/261211pressgian.pdf"
         }
       ],
@@ -1992,11 +2046,13 @@
         }
       ],
       "sourceUrls": [
-        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html"
+        "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/9/24099.html",
+        "https://www.city.ayase.kanagawa.jp/soshiki/hishokohoka/pressrelease/press_50/25615.html",
+        "https://www.city.ayase.kanagawa.jp/soshiki/hishokohoka/pressrelease/press_49/25505.html"
       ],
       "startDate": "2026-11-26",
       "endDate": "2026-12-16",
-      "notes": "開催中のため、12月16日最終日の採決結果・陳情審査結果・会議録は未公表です。未議決分はその旨を表示しています。第73号議案（工事請負契約の変更）は最終日議事日程になく初日処理とみられますが、公式審議結果を確認できていません。一般質問は通告項目のみで、答弁要旨は議会だより次号（令和9年2月15日予定）・会議録の公表後に追加します。"
+      "notes": "12月16日に閉会しました。審議結果は公式の審議結果一覧表・議案等審査結果一覧表に基づきます。第9号・第10号報告は11月26日の議事日程に掲載されていますが、公式の結果表記は確認できませんでした。一般質問は通告項目のみで、答弁要旨は議会だより次号（令和9年2月15日予定）・会議録の公表後に追加します。議員ごとの賛否も議会だよりで公表された範囲で追加します。"
     },
     {
       "id": "2027-03-regular",
